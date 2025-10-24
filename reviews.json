@@ -1,0 +1,28 @@
+{
+  "google_rating": "4.0/5",
+  "total_reviews": "17+",
+  "source": "Multiple review platforms including Nicelocal and Restaurant Guru",
+  "reviews": [
+    {
+      "author": "Local Customer",
+      "rating": 5,
+      "text": "Super lecker! Generous portions for the price. The staff is very friendly and welcoming.",
+      "date": "2024",
+      "platform": "Nicelocal"
+    },
+    {
+      "author": "Berlin Resident",
+      "rating": 5,
+      "text": "The bread rolls taste excellent! Great quality and always fresh. A staple in the neighborhood.",
+      "date": "2024",
+      "platform": "Restaurant Guru"
+    },
+    {
+      "author": "Regular Customer",
+      "rating": 4,
+      "text": "Burgers and pasta salad are amazing - the pasta salad tastes 'wie von Mama' (like mom's). Been coming here for years!",
+      "date": "2024",
+      "platform": "Review Site"
+    }
+  ]
+}

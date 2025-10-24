@@ -1,0 +1,90 @@
+{
+  "categories": [
+    {
+      "name": "Salate (Salads)",
+      "icon": "🥗",
+      "items": [
+        {"name": "Fresh Mixed Salad", "description": "Seasonal greens with house dressing"},
+        {"name": "Turkish Shepherd Salad", "description": "Tomatoes, cucumbers, onions, peppers"}
+      ]
+    },
+    {
+      "name": "Belegte Brötchen (Sandwiches)",
+      "icon": "🥖",
+      "items": [
+        {"name": "Classic Brötchen", "description": "Freshly baked rolls with various toppings"},
+        {"name": "Turkish Specialty Sandwich", "description": "Traditional flavors"}
+      ]
+    },
+    {
+      "name": "Pasta",
+      "icon": "🍝",
+      "items": [
+        {"name": "Pasta Salad", "description": "Homemade 'wie von Mama' - like mom's"},
+        {"name": "Hot Pasta Dishes", "description": "Various pasta options"}
+      ]
+    },
+    {
+      "name": "Burger",
+      "icon": "🍔",
+      "items": [
+        {"name": "Classic Burger", "description": "Juicy beef patty with fresh toppings"},
+        {"name": "Specialty Burgers", "description": "Various burger creations"}
+      ]
+    },
+    {
+      "name": "Börek",
+      "icon": "🥟",
+      "items": [
+        {"name": "Turkish Börek", "description": "Traditional pastry with savory fillings"},
+        {"name": "Cheese Börek", "description": "Filled with fresh cheese"}
+      ]
+    },
+    {
+      "name": "Toasts & Hot Dog",
+      "icon": "🌭",
+      "items": [
+        {"name": "Grilled Toast", "description": "Various toast combinations"},
+        {"name": "Hot Dog", "description": "Classic hot dog with toppings"}
+      ]
+    },
+    {
+      "name": "Gebäck & Süßgebäck (Pastries)",
+      "icon": "🥐",
+      "items": [
+        {"name": "Fresh Pastries", "description": "Daily baked selection"},
+        {"name": "Sweet Pastries", "description": "Traditional sweet treats"}
+      ]
+    },
+    {
+      "name": "Kuchen (Cakes)",
+      "icon": "🍰",
+      "items": [
+        {"name": "Daily Cake Selection", "description": "Homemade cakes"},
+        {"name": "Seasonal Specialties", "description": "Changing selection"}
+      ]
+    },
+    {
+      "name": "Ice Cream",
+      "icon": "🍦",
+      "items": [
+        {"name": "Ice Cream", "description": "Various flavors available"}
+      ]
+    },
+    {
+      "name": "Beverages",
+      "icon": "☕",
+      "items": [
+        {"name": "Coffee & Tea", "description": "Hot beverages"},
+        {"name": "Soft Drinks", "description": "Non-alcoholic beverages"},
+        {"name": "Alcoholic Drinks", "description": "Beer and other beverages"}
+      ]
+    }
+  ],
+  "specialties": [
+    "Turkish Specialties & Delivery Service",
+    "Hermes Paketshop Services",
+    "Late Night Spätkauf (Kiosk)",
+    "Over 20 Years in Business"
+  ]
+}
